@@ -1,6 +1,6 @@
 {
-  "version": "2026-11-28",
-  "hash": "4b6448e1e625f373a2f4920fc86da3e77e259507e8051b2bcb0e352b574614b3",
+  "version": "2026-11-30",
+  "hash": "dbb99078c047a0742a7b7aea36e305bdddf40e1e59aca5b2033d47d0d8f80b29",
   "registros": {
     "pais": 116,
     "deporte": 37,
@@ -9,7 +9,7 @@
     "evento": 10382,
     "senal": 210,
     "programa": 1170,
-    "equipo": 4598,
+    "equipo": 4599,
     "etapa": 180,
     "empresa": 325,
     "marca": 1746,
