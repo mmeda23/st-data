@@ -1,18 +1,18 @@
 {
-  "version": "2026-11-30",
-  "hash": "dbb99078c047a0742a7b7aea36e305bdddf40e1e59aca5b2033d47d0d8f80b29",
+  "version": "2026-12-01",
+  "hash": "db85f040e4c4d357fafef04f8590df5cf187a715eee916d256c5f0f3dedae3f4",
   "registros": {
     "pais": 116,
     "deporte": 37,
     "categoria": 500,
     "torneo": 1414,
-    "evento": 10382,
+    "evento": 10385,
     "senal": 210,
     "programa": 1170,
     "equipo": 4599,
     "etapa": 180,
     "empresa": 325,
-    "marca": 1746,
+    "marca": 1767,
     "elemento": 369,
     "medioGrafico": 177
   },
