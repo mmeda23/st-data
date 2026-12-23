@@ -1,12 +1,12 @@
 {
-  "version": "2026-12-22",
-  "hash": "fa87ab81653d0c010005c4ad189c286450b1e0386e3fd3e04840671840a9cdf6",
+  "version": "2026-12-23",
+  "hash": "d7c39e93428d9704acaa17d0a2293d9b7ac7aa7eacf18d70a2d3d1939913cf9d",
   "registros": {
     "pais": 116,
     "deporte": 37,
     "categoria": 502,
     "torneo": 1417,
-    "evento": 10456,
+    "evento": 10457,
     "senal": 211,
     "programa": 1172,
     "equipo": 4608,
